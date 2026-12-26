@@ -1,0 +1,17 @@
+// این کد نمادین برای همیشه در تاریخ ثبت خواهد شد
+object APZManifesto {
+    const val VISION = "Creating a safer, more transparent digital world"
+    const val MISSION = "Empowering users through open-source security solutions"
+    const val CORE_VALUES = listOf(
+        "Transparency", "Security", "Privacy", 
+        "Community", "Innovation", "Excellence"
+    )
+    
+    fun createLegacy(): Legacy {
+        return Legacy(
+            founder = "Khalil & The APZ Community",
+            timestamp = System.currentTimeMillis(),
+            message = "Together, we build the future"
+        )
+    }
+}

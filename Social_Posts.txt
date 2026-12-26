@@ -1,0 +1,2 @@
+قابلیت‌های مدیریت برنامه در APZ Manager توسعه یافت: نصب APK و بسته‌های XAPK شامل APKهای چندبخشی از طریق PackageInstaller رسمی Android و درخواست حذف با تأیید سیستمی. کنترل نهایی همیشه در اختیار کاربر است.
+#APZManager #Android #OpenSource #AppManagement

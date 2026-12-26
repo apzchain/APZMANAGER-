@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name">Administrador APZ</string>
+    <string name="app_description">Administrador avanzado de aplicaciones Android con enfoque en seguridad</string>
+    
+    <!-- Main Navigation -->
+    <string name="home_title">Administrador APZ</string>
+    <string name="apps">Aplicaciones</string>
+    <string name="backup">Copia de seguridad</string>
+    <string name="cleanup">Limpieza</string>
+    <string name="settings">Configuración</string>
+    
+    <!-- Common Actions -->
+    <string name="install">Instalar</string>
+    <string name="uninstall">Desinstalar</string>
+    <string name="backup_action">Copia de seguridad</string>
+    <string name="restore">Restaurar</string>
+    <string name="scan">Escanear</string>
+    <string name="analyze">Analizar</string>
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="save">Guardar</string>
+    <string name="search">Buscar</string>
+    <string name="filter">Filtrar</string>
+    
+    <!-- Security -->
+    <string name="security_analysis">Análisis de seguridad</string>
+    <string name="risk_level">Nivel de riesgo</string>
+    <string name="permissions">Permisos</string>
+    <string name="dangerous_permissions">Permisos peligrosos</string>
+    <string name="security_warnings">Advertencias de seguridad</string>
+    <string name="risk_score">Puntuación de riesgo</string>
+    
+    <!-- Backup -->
+    <string name="create_backup">Crear copia de seguridad</string>
+    <string name="backup_list">Lista de copias de seguridad</string>
+    <string name="backup_size">Tamaño de copia de seguridad</string>
+    <string name="backup_date">Fecha de copia de seguridad</string>
+    <string name="encrypt_backup">Cifrar copia de seguridad</string>
+    
+    <!-- Cleanup -->
+    <string name="storage_cleanup">Limpieza de almacenamiento</string>
+    <string name="cache_cleanup">Limpieza de caché</string>
+    <string name="residual_files">Archivos residuales</string>
+    <string name="space_freed">Espacio liberado</string>
+    
+    <!-- Settings -->
+    <string name="language">Idioma</string>
+    <string name="theme">Tema</string>
+    <string name="security_settings">Configuración de seguridad</string>
+    <string name="about">Acerca de</string>
+    
+    <!-- Messages -->
+    <string name="backup_success">Copia de seguridad creada exitosamente</string>
+    <string name="backup_error">Error al crear copia de seguridad</string>
+    <string name="cleanup_complete">Limpieza completada</string>
+    <string name="analysis_complete">Análisis de seguridad completado</string>
+</resources>

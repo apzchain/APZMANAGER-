@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name">مدیر APZ</string>
+    <string name="app_description">مدیر پیشرفته اپلیکیشن‌های اندروید با تمرکز بر امنیت</string>
+    
+    <!-- Main Navigation -->
+    <string name="home_title">مدیر APZ</string>
+    <string name="apps">برنامه‌ها</string>
+    <string name="backup">پشتیبان</string>
+    <string name="cleanup">پاکسازی</string>
+    <string name="settings">تنظیمات</string>
+    
+    <!-- Common Actions -->
+    <string name="install">نصب</string>
+    <string name="uninstall">حذف</string>
+    <string name="backup_action">پشتیبان‌گیری</string>
+    <string name="restore">بازگردانی</string>
+    <string name="scan">اسکن</string>
+    <string name="analyze">تحلیل</string>
+    <string name="delete">حذف</string>
+    <string name="cancel">انصراف</string>
+    <string name="confirm">تأیید</string>
+    <string name="save">ذخیره</string>
+    <string name="search">جستجو</string>
+    <string name="filter">فیلتر</string>
+    
+    <!-- Security -->
+    <string name="security_analysis">تحلیل امنیتی</string>
+    <string name="risk_level">سطح ریسک</string>
+    <string name="permissions">مجوزها</string>
+    <string name="dangerous_permissions">مجوزهای خطرناک</string>
+    <string name="security_warnings">هشدارهای امنیتی</string>
+    <string name="risk_score">امتیاز ریسک</string>
+    
+    <!-- Backup -->
+    <string name="create_backup">ایجاد پشتیبان</string>
+    <string name="backup_list">لیست پشتیبان‌ها</string>
+    <string name="backup_size">اندازه پشتیبان</string>
+    <string name="backup_date">تاریخ پشتیبان</string>
+    <string name="encrypt_backup">رمزنگاری پشتیبان</string>
+    
+    <!-- Cleanup -->
+    <string name="storage_cleanup">پاکسازی فضای ذخیره‌سازی</string>
+    <string name="cache_cleanup">پاکسازی کش</string>
+    <string name="residual_files">فایل‌های باقیمانده</string>
+    <string name="space_freed">فضای آزاد شده</string>
+    
+    <!-- Settings -->
+    <string name="language">زبان</string>
+    <string name="theme">تم</string>
+    <string name="security_settings">تنظیمات امنیتی</string>
+    <string name="about">درباره</string>
+    
+    <!-- Messages -->
+    <string name="backup_success">پشتیبان با موفقیت ایجاد شد</string>
+    <string name="backup_error">خطا در ایجاد پشتیبان</string>
+    <string name="cleanup_complete">پاکسازی تکمیل شد</string>
+    <string name="analysis_complete">تحلیل امنیتی تکمیل شد</string>
+</resources>

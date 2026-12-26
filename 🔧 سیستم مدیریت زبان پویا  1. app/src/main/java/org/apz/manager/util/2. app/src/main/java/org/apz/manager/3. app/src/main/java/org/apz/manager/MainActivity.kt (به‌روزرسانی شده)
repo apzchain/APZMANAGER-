@@ -1,0 +1,20 @@
+package org.apz.manager
+
+import android.os.Bundle
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material3.Surface
+import androidx.compose.ui.Modifier
+import org.apz.manager.ui.ApzApp
+
+class MainActivity : BaseActivity() {
+    
+    @Composable
+    override fun AppContent() {
+        Surface(
+            modifier = Modifier.fillMaxSize(),
+            color = androidx.compose.material3.MaterialTheme.colorScheme.background
+        ) {
+            ApzApp()
+        }
+    }
+}

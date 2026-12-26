@@ -1,0 +1,70 @@
+apz-manager/
+├── app/
+│   ├── src/main/java/org/apz/manager/
+│   │   ├── MainActivity.kt
+│   │   ├── di/
+│   │   │   └── AppModule.kt
+│   │   ├── ui/
+│   │   │   ├── ApzApp.kt
+│   │   │   ├── HomeScreen.kt
+│   │   │   ├── InstallScreen.kt
+│   │   │   ├── AppDetailsScreen.kt
+│   │   │   ├── CleanupScreen.kt
+│   │   │   ├── BackupScreen.kt
+│   │   │   └── components/
+│   │   │       ├── SecurityWarningDialog.kt
+│   │   │       ├── PermissionAnalysisCard.kt
+│   │   │       └── RiskIndicator.kt
+│   │   ├── feature/
+│   │   │   ├── details/
+│   │   │   │   ├── AppDetailsViewModel.kt
+│   │   │   │   └── AppDetailsRepository.kt
+│   │   │   ├── install/
+│   │   │   │   ├── Installer.kt
+│   │   │   │   ├── PackageManager.kt
+│   │   │   │   └── SecurityAnalyzer.kt
+│   │   │   ├── backup/
+│   │   │   │   ├── BackupManager.kt
+│   │   │   │   ├── BackupViewModel.kt
+│   │   │   │   └── RestoreManager.kt
+│   │   │   ├── cleanup/
+│   │   │   │   ├── CleanupManager.kt
+│   │   │   │   └── CleanupViewModel.kt
+│   │   │   └── security/
+│   │   │       ├── RiskEngine.kt
+│   │   │       ├── PermissionAnalyzer.kt
+│   │   │       └── ThreatDetector.kt
+│   │   └── util/
+│   │       ├── Extensions.kt
+│   │       ├── SecurityUtils.kt
+│   │       ├── FileUtils.kt
+│   │       └── ShizukuManager.kt
+│   ├── src/main/res/
+│   │   ├── values/
+│   │   │   ├── strings.xml
+│   │   │   ├── colors.xml
+│   │   │   └── themes.xml
+│   │   ├── values-fa/
+│   │   │   └── strings.xml
+│   │   ├── xml/
+│   │   │   ├── backup_rules.xml
+│   │   │   ├── data_extraction_rules.xml
+│   │   │   └── file_paths.xml
+│   │   └── layout/
+│   └── AndroidManifest.xml
+├── core/
+│   └── src/main/java/org/apz/core/
+│       ├── model/
+│       │   ├── AppInfo.kt
+│       │   ├── BackupInfo.kt
+│       │   ├── RiskLevel.kt
+│       │   └── SecurityScanResult.kt
+│       ├── constants/
+│       │   ├── AppConstants.kt
+│       │   └── PermissionGroups.kt
+│       └── utils/
+│           └── CommonExtensions.kt
+├── build.gradle.kts
+├── settings.gradle.kts
+├── proguard-rules.pro
+└── README.md

@@ -1,0 +1,3 @@
+# تغییر زبان دستگاه برای تست
+adb shell "setprop persist.sys.language fa"
+adb shell "setprop persist.sys.country IR"

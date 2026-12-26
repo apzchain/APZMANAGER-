@@ -1,0 +1,23 @@
+app/src/main/res/
+├── values/           (پیش‌فرض - انگلیسی)
+│   └── strings.xml
+├── values-fa/        (فارسی)
+│   └── strings.xml
+├── values-ar/        (عربی)
+│   └── strings.xml
+├── values-es/        (اسپانیایی)
+│   └── strings.xml
+├── values-fr/        (فرانسوی)
+│   └── strings.xml
+├── values-de/        (آلمانی)
+│   └── strings.xml
+├── values-zh/        (چینی)
+│   └── strings.xml
+├── values-ja/        (ژاپنی)
+│   └── strings.xml
+├── values-ru/        (روسی)
+│   └── strings.xml
+├── values-tr/        (ترکی استانبولی)
+│   └── strings.xml
+└── values-hi/        (هندی)
+    └── strings.xml

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name">مدير APZ</string>
+    <string name="app_description">مدير متقدم لتطبيقات أندرويد مع تركيز على الأمان</string>
+    
+    <!-- Main Navigation -->
+    <string name="home_title">مدير APZ</string>
+    <string name="apps">التطبيقات</string>
+    <string name="backup">النسخ الاحتياطي</string>
+    <string name="cleanup">التنظيف</string>
+    <string name="settings">الإعدادات</string>
+    
+    <!-- Common Actions -->
+    <string name="install">تثبيت</string>
+    <string name="uninstall">إلغاء التثبيت</string>
+    <string name="backup_action">نسخ احتياطي</string>
+    <string name="restore">استعادة</string>
+    <string name="scan">مسح</string>
+    <string name="analyze">تحليل</string>
+    <string name="delete">حذف</string>
+    <string name="cancel">إلغاء</string>
+    <string name="confirm">تأكيد</string>
+    <string name="save">حفظ</string>
+    <string name="search">بحث</string>
+    <string name="filter">تصفية</string>
+    
+    <!-- Security -->
+    <string name="security_analysis">التحليل الأمني</string>
+    <string name="risk_level">مستوى المخاطرة</string>
+    <string name="permissions">الأذونات</string>
+    <string name="dangerous_permissions">الأذونات الخطيرة</string>
+    <string name="security_warnings">تحذيرات أمنية</string>
+    <string name="risk_score">نتيجة المخاطرة</string>
+    
+    <!-- Backup -->
+    <string name="create_backup">إنشاء نسخة احتياطية</string>
+    <string name="backup_list">قائمة النسخ الاحتياطية</string>
+    <string name="backup_size">حجم النسخة الاحتياطية</string>
+    <string name="backup_date">تاريخ النسخة الاحتياطية</string>
+    <string name="encrypt_backup">تشفير النسخة الاحتياطية</string>
+    
+    <!-- Cleanup -->
+    <string name="storage_cleanup">تنظيف مساحة التخزين</string>
+    <string name="cache_cleanup">تنظيف ذاكرة التخزين المؤقت</string>
+    <string name="residual_files">الملفات المتبقية</string>
+    <string name="space_freed">المساحة المُحررة</string>
+    
+    <!-- Settings -->
+    <string name="language">اللغة</string>
+    <string name="theme">السمة</string>
+    <string name="security_settings">الإعدادات الأمنية</string>
+    <string name="about">حول</string>
+    
+    <!-- Messages -->
+    <string name="backup_success">تم إنشاء النسخة الاحتياطية بنجاح</string>
+    <string name="backup_error">فشل في إنشاء النسخة الاحتياطية</string>
+    <string name="cleanup_complete">اكتمل التنظيف</string>
+    <string name="analysis_complete">اكتمل التحليل الأمني</string>
+</resources>

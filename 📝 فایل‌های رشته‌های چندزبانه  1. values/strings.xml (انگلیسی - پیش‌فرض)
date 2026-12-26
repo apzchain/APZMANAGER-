@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name">APZ Manager</string>
+    <string name="app_description">Advanced Android Application Manager with Security Focus</string>
+    
+    <!-- Main Navigation -->
+    <string name="home_title">APZ Manager</string>
+    <string name="apps">Applications</string>
+    <string name="backup">Backup</string>
+    <string name="cleanup">Cleanup</string>
+    <string name="settings">Settings</string>
+    
+    <!-- Common Actions -->
+    <string name="install">Install</string>
+    <string name="uninstall">Uninstall</string>
+    <string name="backup_action">Backup</string>
+    <string name="restore">Restore</string>
+    <string name="scan">Scan</string>
+    <string name="analyze">Analyze</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="save">Save</string>
+    <string name="search">Search</string>
+    <string name="filter">Filter</string>
+    
+    <!-- Security -->
+    <string name="security_analysis">Security Analysis</string>
+    <string name="risk_level">Risk Level</string>
+    <string name="permissions">Permissions</string>
+    <string name="dangerous_permissions">Dangerous Permissions</string>
+    <string name="security_warnings">Security Warnings</string>
+    <string name="risk_score">Risk Score</string>
+    
+    <!-- Backup -->
+    <string name="create_backup">Create Backup</string>
+    <string name="backup_list">Backup List</string>
+    <string name="backup_size">Backup Size</string>
+    <string name="backup_date">Backup Date</string>
+    <string name="encrypt_backup">Encrypt Backup</string>
+    
+    <!-- Cleanup -->
+    <string name="storage_cleanup">Storage Cleanup</string>
+    <string name="cache_cleanup">Cache Cleanup</string>
+    <string name="residual_files">Residual Files</string>
+    <string name="space_freed">Space Freed</string>
+    
+    <!-- Settings -->
+    <string name="language">Language</string>
+    <string name="theme">Theme</string>
+    <string name="security_settings">Security Settings</string>
+    <string name="about">About</string>
+    
+    <!-- Messages -->
+    <string name="backup_success">Backup created successfully</string>
+    <string name="backup_error">Backup failed</string>
+    <string name="cleanup_complete">Cleanup completed</string>
+    <string name="analysis_complete">Security analysis completed</string>
+</resources>

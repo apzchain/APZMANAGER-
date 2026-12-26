@@ -1,0 +1,21 @@
+@Composable
+fun HomeScreen(
+    onAppClick: (String) -> Unit,
+    onInstallClick: () -> Unit,
+    onCleanupClick: () -> Unit,
+    onSettingsClick: () -> Unit  // اضافه شده
+) {
+    // ... کدهای قبلی ...
+    
+    Scaffold(
+        floatingActionButton = {
+            ExtendedFloatingActionButton(
+                onClick = onSettingsClick,
+                icon = { Icon(Icons.Default.Settings, contentDescription = "تنظیمات") },
+                text = { Text("تنظیمات") }
+            )
+        }
+    ) { padding ->
+        // ... محتوای قبلی ...
+    }
+}
